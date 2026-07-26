@@ -196,3 +196,18 @@ body{
 .box-equal:hover{
     background-color: hsl(6, 60%, 57%)!important;
 }
+
+@media screen and (max-width: 767px) {
+    .container{ 
+        width: 60%;
+        height: 90%;
+    } 
+}
+
+@media screen and (max-width: 480px) {
+    .container{ 
+        width: 80%;
+        height: 90%;
+    }
+}
+
